@@ -1,0 +1,46 @@
+<h1>Hello Students</h1>
+<h2>Edit records</h2>
+
+<%= form_with model: @student do |form|%>
+<div>
+    <%= form.label :First_Name, "First Name:"%> <%#We can give any name % method structure is (Field Name, Display Name)%>
+    <%= form.text_field :fname %>  <%#This fname should be same as the name in db/schema.rb%>
+</div>
+<br>
+
+<div>
+    <%= form.label :Last_Name %>
+    <%= form.text_field :lname %>
+</div>
+<br>
+
+<div>
+    <%= form.label :Email %>
+    <%= form.text_field :email %>
+</div>
+<br>
+
+<div>
+    <%= form.label :Adddress %>
+    <%= form.text_field :address %>
+</div>
+<br>
+
+
+<div>
+    <%= form.label :Contact_Number %>
+    <%= form.text_field :contact_number %>
+</div>
+<br>
+
+<div>
+    <%= form.label :Date_of_Birth %>
+    <%= form.date_field :Birth_date %>
+</div>
+<br>
+
+<div>
+    <%= form.submit "Click Here to Update" %>
+</div>
+
+<%end%> 

@@ -1,0 +1,11 @@
+<h1> Details of Student: </h1>
+<%#To Display the content%>
+<p><strong>First Name:</strong><%= @student.fname%></p>
+<p><strong>Last Name:</strong><%= @student.lname%></p>
+<p><strong>Email:</strong><%= @student.email%></p>
+<p><strong>Address:</strong><%= @student.address%></p>
+<p><strong>Contact Number:</strong><%= @student.contact_number%></p>
+
+<%= link_to "Back", students_path%> <%#This will provide back%> | <%= link_to 'Edit', edit_student_path(@student)%>
+
+<%#Here (@student) is being used to show it as a object and to parse the id of that particular object%> 
